@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t">
+<title id="t">I write firmware for real machines. A small robot follows a moving target.</title>
+<style>
+text{font-family:"Segoe UI Variable Display","SF Pro Display","Segoe UI",system-ui,Roboto,"Helvetica Neue",Arial,sans-serif;fill:#fff}
+.t,.r{animation:12s infinite}
+.t{animation-name:t;animation-timing-function:steps(1,end)}
+.r{animation-name:r;animation-timing-function:cubic-bezier(.3,.1,.2,1)}
+@keyframes t{0%{transform:translateX(860px)}25%{transform:translateX(420px)}50%{transform:translateX(1000px)}75%{transform:translateX(180px)}100%{transform:translateX(860px)}}
+@keyframes r{0%{transform:translateX(180px)}14%,25%{transform:translateX(860px)}39%,50%{transform:translateX(420px)}64%,75%{transform:translateX(1000px)}89%,100%{transform:translateX(180px)}}
+@media (prefers-reduced-motion:reduce){.t,.r{animation:none;transform:translateX(860px)}}
+</style>
+<rect width="1200" height="420" rx="28" fill="#1c2fd6"/>
+<text x="64" y="132" font-size="78" font-weight="700" letter-spacing="-3">I write firmware</text>
+<text x="64" y="214" font-size="78" font-weight="700" letter-spacing="-3">for real machines.</text>
+<rect x="64" y="262" width="1072" height="112" rx="20" fill="#1524a8"/>
+<path d="M104 352H1096" stroke="#8e9aff" stroke-width="3" stroke-linecap="round"/>
+<g class="t"><path d="M-11 274h22L0 291z" fill="#ffd23e"/></g>
+<g class="r"><rect x="-38" y="323" width="76" height="28" rx="14" fill="#10132b"/><circle cx="-23" cy="337" r="8" fill="#8e9aff"/><circle cy="337" r="8" fill="#8e9aff"/><circle cx="23" cy="337" r="8" fill="#8e9aff"/><rect x="-29" y="299" width="58" height="25" rx="6" fill="#fff"/><circle cy="311" r="6" fill="#1c9a5b"/></g>
+</svg>

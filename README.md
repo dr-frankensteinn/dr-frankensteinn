@@ -2,7 +2,9 @@
 
 Hi, I'm Atharva, an embedded and robotics engineer in Germany. I'm studying for an M.Eng. in Mechatronics and Robotics at Hochschule Schmalkalden, with graduation expected in 2027. Before that, I spent two years building robots and industrial devices in India.
 
-**I'm looking for working student roles, internships and thesis projects from February 2027, anywhere in Germany.** [Message me on LinkedIn](https://www.linkedin.com/in/atharva791)
+**I'm looking for working student roles, internships and thesis projects from February 2027, anywhere in Germany.** [Email me](mailto:hello@atharva.cv) or [message me on LinkedIn](https://www.linkedin.com/in/atharva791).
+
+**[Visit atharva.cv](https://atharva.cv)** to see my work and drive a simulated robot with lidar, a camera and a live map.
 
 ## Machines I've worked on
 
